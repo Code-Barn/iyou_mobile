@@ -16,5 +16,6 @@
 - [ ] Barcode scanner plugin (`tauri-plugin-barcode-scanner`) is conditional on `cfg(any(target_os = "android", target_os = "ios"))`. Confirm desktop builds exclude it cleanly.
 - [ ] Deep-link plugin configured for mobile — verify universal link handling works for OIDC callback.
 - [ ] Desktop fallback uses `tauri-plugin-single-instance` with deep-link feature — confirm no conflict with mobile deep-link path.
+- [ ] **Ecosystem Doc Organization:** Standardize repo layout to match iyou_wun precedent — root: `AGENT.md`, `README.md`; `docs/`: `DEVELOPER_GUIDE.md`, `DESIGN_DOC.md`, `TODO.md`, `ecosystem_shared/`, `archive/`.
 
 ---
