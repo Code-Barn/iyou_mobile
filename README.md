@@ -71,3 +71,13 @@ export default defineConfig([
   },
 ])
 ```
+
+## did_rust Parity (SEC-003)
+
+`src-tauri` consumes the shared DID/crypto library via a Cargo path dependency (`did_rust = { path = "../../did_rust" }`), so this app always builds whatever the local `CODE_BASE/did_rust` checkout currently has checked out — including unpushed or drifted commits. Verify alignment before building or deploying:
+
+```bash
+bash ../did_rust/scripts/check_did_submodules.sh       # exit 0 = aligned
+```
+
+If it exits `1`, sync the submodule consumers (`iyou_idp`, `iyou_home`) with `git submodule update --remote --merge <path>` per `../did_rust/docs/strategy/SECURITY_HARDENING.md`.
