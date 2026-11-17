@@ -19,7 +19,7 @@ function SignaturePrompt({ challenge, source, onApprove, onReject }: SignaturePr
         </div>
 
         <p className="prompt-source">
-          from <strong>iYou IdP</strong>
+          from <strong>iyou_idp</strong>
           {source && <span className="prompt-source-detail"> ({source})</span>}
         </p>
 

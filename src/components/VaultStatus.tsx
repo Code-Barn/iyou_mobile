@@ -12,7 +12,7 @@ function VaultStatus({ did, onOpenScanner }: VaultStatusProps) {
           <path d="M7 11V7a5 5 0 0 1 10 0v4" />
         </svg>
       </div>
-      <h1>iYou Vault</h1>
+      <h1>iyou Vault</h1>
       <div className="did-card">
         <span className="did-label">Active DID</span>
         <span className="did-value">{did}</span>

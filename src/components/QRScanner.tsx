@@ -41,7 +41,7 @@ function QRScanner({ onScan, onBack }: QRScannerProps) {
       </div>
 
       <form onSubmit={handleSubmit} className="manual-form">
-        <label>Paste the full iYouAuth URI or challenge string:</label>
+        <label>Paste the full iyouAuth URI or challenge string:</label>
         <input
           type="text"
           value={manualInput}
